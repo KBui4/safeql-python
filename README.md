@@ -1,4 +1,4 @@
-For CS6364 Implementation-based Research Project
+For CS6360 Implementation-based Research Project
 
 
 This is a Python implementation of SafeQL.
